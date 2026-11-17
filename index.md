@@ -4,30 +4,30 @@ layout: about
 
 ## About Me
 
-I am a second-year Computer Science PhD student at Northeastern University's [Khoury College of Computer Science](https://www.khoury.northeastern.edu/), advised by [Prof. Mai ElSherief](https://www.maielsherief.com/). 
+I am a third-year Computer Science PhD student at Northeastern University's [Khoury College of Computer Science](https://www.khoury.northeastern.edu/).
 
-📍 **Summer 2026:** Applied Research Intern at Adobe, working on latency optimization with Arko Mukherjee, Junxuan Li, and Subhojyoti Mukherjee.
-
-Previously, I was a Software Engineer at Amazon (Seattle) within the [Selection Monitoring and Catalog Systems](https://www.amazon.jobs/content/en/teams/e-commerce-foundation/ascs) team. I hold an MS in CS from [Georgia Tech](https://www.gatech.edu/), where I conducted research with [Prof. Srijan Kumar](https://faculty.cc.gatech.edu/~srijan/) in the CLAWS Lab. I also serve as a research mentor at [SimPPL](https://simppl.org/).
+This past summer I interned as an Applied Research Intern at Adobe, working on latency optimization in Agentic Editing Design Loops with Arko Mukherjee, Junxuan Li, and Subhojyoti Mukherjee. Previously, I was a Software Engineer at Amazon (Seattle) within the [Selection Monitoring and Catalog Systems](https://www.amazon.jobs/content/en/teams/e-commerce-foundation/ascs) team. I hold an MS in CS from [Georgia Tech](https://www.gatech.edu/), where I conducted research with [Prof. Srijan Kumar](https://faculty.cc.gatech.edu/~srijan/) in the CLAWS Lab. I also serve as a research mentor at [SimPPL](https://simppl.org/).
 
 ## Research Interests
 
 I design AI systems that are safer, more controllable, and socially and cognitively aligned. 
 
-### 🤹🏼 Persona Representation & Personalization
-* **Human Personas:** Investigating how models internalize human traits mechanistically and behaviorally, using latent subspaces for precise behavioral control.
-* **User Context:** Evaluating how demographics, [dialect](https://arxiv.org/abs/2410.20490), and identity affect model behavior and [empathy variation](https://arxiv.org/pdf/2510.10328).
-* **World Maps:** Studying how geographic and spatial knowledge is structured within model weights.
+### 🔍 Interpretability & Safety
+* **Instruction Hierarchy:** Studying how models compose and prioritize instructions when multiple, potentially conflicting instructions share a context.
+* **Counterfactual Safety:** Examining why models default to context over their own safety priors, even when the context is toxic or harmful.
+* **Behavioral Detection:** Identifying and neutralizing adversarial, harmful, or negative social behaviors in LLMs, including nuanced phenomena like [dog whistles](https://drive.google.com/file/d/1hYIJjy92jo9VgBmfIY3AZTr-KUbr0dTa/view) and [hate speech reasoning](https://ananyamalikk.substack.com/p/intent-to-hate).
 
-### 🧠 Cognitive & Social Alignment
-* **Cognitive-Inspired LLMs:** Grounding model architecture and optimization in human cognition to improve reasoning capabilities and complex problem-solving.
-* **Inference-Time Steering:** Using activation patching and causal mediation analysis to mitigate bias and modulate behavior without retraining.
-* **Robust Reasoning:** Developing lightweight interventions to ensure [consistent, human-aligned chain-of-thought processes](https://openreview.net/forum?id=v0XkjgeD6U&referrer=%5Bthe%20profile%20of%20Ananya%20Malik%5D(%2Fprofile%3Fid%3D~Ananya_Malik1)).
+### 🧩 Reasoning
+* **Belief Updating in Reasoning Traces:** Studying how a model updates its belief state toward a final decision through metacognitive tokens in the chain of thought.
+* **Robust Reasoning:** Developing lightweight interventions to ensure [consistent, human-aligned chain-of-thought processes](https://openreview.net/forum?id=v0XkjgeD6U&referrer=%5Bthe%20profile%20of%20Ananya%20Malik%5D(%2Fprofile%3Fid%3D~Ananya_Malik1)), including [chain-of-thought injection as an inference-time safety intervention](https://openreview.net/pdf?id=v0XkjgeD6U).
+* **Cognitive-Inspired LLMs:** Drawing on human cognition to improve reasoning and complex problem-solving.
 
-### 🤝🌐 Computational Social Science & Safety
-* **Healthy Communities:** Developing NLP tools to detect nuanced online phenomena like [dog whistles](https://drive.google.com/file/d/1hYIJjy92jo9VgBmfIY3AZTr-KUbr0dTa/view) and [hate speech reasoning](https://ananyamalikk.substack.com/p/intent-to-hate).
-* **Behavioral Detection:** Identifying, studying, and neutralizing adversarial, harmful, or negative social behaviors in LLMs.
-* **Intent Analysis:** Applying optimized prompts to analyze social trends, such as digital expressions of [motherhood burnout](https://arxiv.org/abs/2602.07781).
+### 🤹🏼 Persona, Language & Alignment
+* **Human Personas:** Investigating how models internalize human traits mechanistically and behaviorally[extracting persona subspaces via iterative nullspace projection](https://arxiv.org/abs/2610.04676).
+* **Dialect & Linguistic Features:** Studying how [dialect](https://arxiv.org/abs/2410.20490), linguistic features, and identity cues shape model behavior, from [empathy variation](https://arxiv.org/abs/2510.10328) to [hate classification](https://aclanthology.org/2025.findings-emnlp.1357.pdf).
+* **User Context:** Evaluating how demographics and identity signals shift model responses, including [gender and racial stereotypes](https://arxiv.org/abs/2311.14788) and [authority or roles in the speech](https://arxiv.org/abs/2602.07781), and where personalization helps or harms.
+* **Cognitive & Social Alignment:** Grounding optimization in human cognition and using inference-time steering (activation patching, causal mediation) to mitigate bias and modulate behavior without retraining.
+
 
 ---
 
@@ -36,9 +36,11 @@ I design AI systems that are safer, more controllable, and socially and cognitiv
   <div style="display: flex; gap: 0.5em;">
     <select id="filter-year" class="filter-select">
       <option value="all">All Years</option>
+      <option value="2026">2026</option>
       <option value="2025">2025</option>
       <option value="2024">2024</option>
       <option value="2023">2023</option>
+      <option value="2022">2022</option>
       <option value="2021">2021</option>
       <option value="2020">2020</option>
     </select>
@@ -49,11 +51,64 @@ I design AI systems that are safer, more controllable, and socially and cognitiv
       <option value="Workshop">Workshop</option>
       <option value="Journal">Journal</option>
       <option value="Pre-print">Pre-print</option>
+      <option value="Under Review">Under Review</option>
     </select>
   </div>
 </div>
 
 <div class="publications">
+
+<div class="publication" data-year="2026" data-conference="Under Review">
+  <div class="pub-header">
+    <span class="tag review-tag">Under Review</span>
+  </div>
+  <p><strong>Malik, Ananya</strong>, Junxuan Li, Subhojyoti Mukherjee, Peter O’Donovan, Monami Banerjee, Anukriti Kumar, and Arko Mukherjee.
+  <em>HALT: Hidden-State-Aware Learned Termination of Agentic Design Editing.</em></p>
+</div>
+
+<div class="publication" data-year="2026" data-conference="Under Review,Pre-print">
+  <div class="pub-header">
+    <span class="tag review-tag">Under Review</span>
+  </div>
+  <p><strong>Malik, Ananya</strong> and Mai ElSherief.
+  <em>Extracting Persona Subspaces Through Iterative Nullspace Projection For Modulation.</em>
+  <a href="https://arxiv.org/abs/2610.04676" target="_blank">📄 Paper Link</a></p>
+</div>
+
+<div class="publication" data-year="2026" data-conference="Under Review,Workshop">
+  <div class="pub-header">
+    <span class="tag review-tag">Under Review</span>
+    <span class="tag conf-tag">NEMI 2026 (Abstract)</span>
+  </div>
+  <p>Guangyuan Weng, <strong>Ananya Malik</strong>, Germans Savcisens, Tamanna Urmi, and David Bau.
+  <em>Mapping the Blind Spots: Cultural Asymmetries in LLM Geographic Representations.</em></p>
+</div>
+
+<div class="publication" data-year="2026" data-conference="Under Review">
+  <div class="pub-header">
+    <span class="tag review-tag">Under Review</span>
+  </div>
+  <p>Bangzhao Shu, <strong>Ananya Malik</strong>, and Mai ElSherief.
+  <em>Angry Bots: Emotional Bias in Language Model Predictions.</em></p>
+</div>
+
+<div class="publication" data-year="2026" data-conference="Workshop">
+  <div class="pub-header">
+    <span class="tag conf-tag">ICLR 2026 Logical Reasoning Workshop</span>
+  </div>
+  <p><strong>Malik, Ananya*</strong>, Lindsay Smith*, Edward James Young, Puria Radmard, Cameron Tice, and Hannes Whittingham.
+  <em>Chain-of-Thought Injection as an Inference-Time Safety Intervention.</em>
+  <a href="https://openreview.net/forum?id=v0XkjgeD6U" target="_blank">📄 Paper Link</a></p>
+</div>
+
+<div class="publication" data-year="2026" data-conference="Pre-print">
+  <div class="pub-header">
+    <span class="tag conf-tag">Pre-print</span>
+  </div>
+  <p>Nazanin Sabri, <strong>Ananya Malik</strong>, Banghao Shu, Jason Jeffrey Snyder, Laurie Kramer, and Mai ElSherief.
+  <em>“He gets to be the fun parent”: Understanding and Supporting Burnt-Out Mothers in Online Communities.</em>
+  <a href="https://arxiv.org/abs/2602.07781" target="_blank">📄 Paper Link</a></p>
+</div>
 
 <div class="publication" data-year="2025" data-conference="Conference">
   <div class="pub-header">
@@ -159,6 +214,9 @@ I design AI systems that are safer, more controllable, and socially and cognitiv
 }
 .conf-tag {
   background-color: #CC7722;
+}
+.review-tag {
+  background-color: #27548A;
 }
 .year-tag {
   background-color: #6c757d;
