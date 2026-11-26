@@ -24,7 +24,7 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: 3.4.1 # Adjust if necessary
+          ruby-version: '3.4' # latest 3.4.x patch
 
       - name: Install dependencies
         run: |
